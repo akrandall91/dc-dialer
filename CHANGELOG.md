@@ -2,6 +2,11 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v28 (Dec 18, 2026)
+- New: reply-rate intelligence from your own history. Read 54 deals and 258 texts across Engaged → Delivered and measured which texts got a reply within 48 hours.
+- The draft checker now shows how texts like this one have done ("Cold numbers/price texts got a reply 89% of the time") and flags the weak ones: generic check-ins to cold leads (11%), "when is a good time to call?" (0 of 4), "any questions?" (1 of 4).
+- Settings → What works: the current reply rates by message type for cold and warm leads, plus a "Re-learn from my pipeline" button to refresh the numbers from your latest deals.
+
 ## v27 (Dec 18, 2026)
 - Retired the saved one-off replies from Dec 16 (Fadia, Dennis, Veronica, Mallory, Edward, Jamyia, Jeff, Jedediah, Arianne). They were overriding the fresh read whenever the customer's last text still contained the same word, so some drafts were days out of date. One even had a blank link ("___").
 - Built-in templates tightened: missed-call and voicemail texts ask one question instead of two; Appointment set reminds them to bring license and insurance; Follow-up ends with a question.
