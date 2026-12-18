@@ -2,6 +2,17 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v29 (Dec 18, 2026)
+- New: 📘 Playbook (Plan tab). Your own library of objections and replies, kept inside the dialer.
+  - 11 situations to start: payment too high, wants a lower price, comparing another dealer, needs to think, not ready yet, no co-signer, credit worries, too many miles, too far away, trade value too low, car sold / not right.
+  - Each has a goal, what to avoid, 2 reply versions, and 3 "if no reply" follow-ups sent in order.
+  - Drafts show the matching situation with "Use A / Use B" buttons and each version's reply rate.
+  - Edit a situation and save it: from then on the dialer uses your wording automatically.
+  - It logs every playbook reply you send, checks 2 days later whether they answered, rotates versions until each has 5 sends, then favors the winner.
+  - If they don't answer, the next follow-up step goes out instead of a generic check-in.
+- Rework a template: paste any DriveCentric template, and it strips the signature and filler, swaps in {first} and {car}, keeps it to one question, and saves it as a new version or a new situation.
+- Copy backup button saves your playbook to the clipboard.
+
 ## v28 (Dec 18, 2026)
 - New: reply-rate intelligence from your own history. Read 54 deals and 258 texts across Engaged → Delivered and measured which texts got a reply within 48 hours.
 - The draft checker now shows how texts like this one have done ("Cold numbers/price texts got a reply 89% of the time") and flags the weak ones: generic check-ins to cold leads (11%), "when is a good time to call?" (0 of 4), "any questions?" (1 of 4).
