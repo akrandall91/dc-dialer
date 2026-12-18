@@ -2,6 +2,15 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v26 (Dec 18, 2026)
+- New: the dialer reads each customer's history to see what's already been sent and what they've sent back, then picks the next thing to send for their stage.
+  - Tracks: availability check, buying timeline, in-store vs virtual, walkaround video (sent vs only offered), photos, Carfax, trade info request, numbers/proposal, credit app, upload link, what to bring, appointment.
+  - Tracks what they sent: trade VIN or photos, co-signer, down amount, documents.
+  - Stage playbooks: Lead (timeline → video → numbers → appointment), Engaged (video → Carfax → trade → numbers → credit app → appointment), Visit (numbers → trade → credit → appointment), Proposal (numbers → credit app → what to bring → appointment).
+  - Open asks: if they still owe you something (trade info, credit app), the next text makes it easier to answer instead of moving on or repeating the same ask.
+  - Generic follow-ups ("just checking in") are replaced with the next real step. Answers to what they said always come first.
+- Profile mode shows the trail: ✓ what's been sent → what's next. The email picks a different next item than the text, so they never get the same offer twice.
+
 ## v25 (Dec 17, 2026)
 - New: Profile mode (Plan tab → "👤 Profile mode"). Goes customer by customer, hot deals first, then the longest since last touch.
 - Each profile shows stage, vehicle, last touch, what's on file (mobile, email, phone), the next move and their last message.
