@@ -2,6 +2,18 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v32 (Dec 19, 2026)
+- New: 🧾 Guest sheet button in the panel header. Connects DriveCentric to the Floor Tool Kit guest sheet so nobody retypes a customer when they show up. DriveCentric stays the record.
+  - Reads the open customer card: first and last name, how they came in (Internet lead, Phone up, or Be-back when the card shows a past visit, plus how they first came in), the car, stock #, trade, and one line on why they're coming (what they want + the last thing they said). Phone numbers and emails never go over.
+  - **They're here**: opens the guest sheet in another tab with the New guest form already filled in. Tap Start the visit there.
+  - **Expected at that time**: puts them on the guest sheet's Expected list (and the desk's "Expected today" line). When they walk in, tap their 🕒 chip, then They're here.
+  - Setting an appointment in the dialer (Appt set) opens the 🧾 box by itself with a time an hour out, ready to adjust.
+  - **Copy**: copies the same info as one block. On the guest sheet (or a tablet), tap 📋 Paste from DriveCentric, or paste it into the Quick fill box.
+  - **Log guest sheet visit to Note**: on the guest sheet tap Copy for DriveCentric, then this puts the whole visit in the customer's Note box (it checks the name matches first). Saves by itself only if "save it automatically" is on.
+  - If the guest sheet tab doesn't answer (still loading or asking for a password), the info is already copied, so Paste works as a fallback.
+- Settings → 🧾 Guest sheet: the guest sheet link and your name on the floor.
+- Needs the Floor Tool Kit update from the same day (expected guests + Paste from DriveCentric).
+
 ## v31 (Dec 19, 2026)
 - New: 🚗 Car intelligence (Plan tab).
   - Reads the Inventory page (about 980 listed vehicles; takes 2–3 minutes, the page is slow while it loads) and saves price, miles, colors, trim, drivetrain for each stock number. Vehicles marked sold or pending are skipped.
