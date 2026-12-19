@@ -2,6 +2,11 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v30 (Dec 19, 2026)
+- Pausing a customer now uses DriveCentric's own Snooze (found on the customer card: Snooze → note + date → Snooze Deal), with a note saying why and when to check back. If Snooze doesn't take the date, it falls back to moving the task date like before.
+- Snooze shows up on Engaged/Visit/Proposal deals; Leads don't have it, so those still get the task date moved.
+- Pause still only happens when you tick the pause box in Review.
+
 ## v29 (Dec 18, 2026)
 - New: 📘 Playbook (Plan tab). Your own library of objections and replies, kept inside the dialer.
   - 11 situations to start: payment too high, wants a lower price, comparing another dealer, needs to think, not ready yet, no co-signer, credit worries, too many miles, too far away, trade value too low, car sold / not right.
