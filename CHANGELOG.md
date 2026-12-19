@@ -2,6 +2,16 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v31 (Dec 19, 2026)
+- New: 🚗 Car intelligence (Plan tab).
+  - Reads the Inventory page (about 980 listed vehicles; takes 2–3 minutes, the page is slow while it loads) and saves price, miles, colors, trim, drivetrain for each stock number. Vehicles marked sold or pending are skipped.
+  - Tracks each stock number over time: new arrivals (first seen after your first read) and price drops.
+  - Builds a "wants" profile for every customer the dialer reads: models they mention (from texts and call summaries), trim (SS, Platinum, Elite…), colors, budget ("9k otd", "under 25"), max miles, and dislikes ("not crazy about a convertible").
+  - Matches wants to what's in stock. Facts show "In stock that fits", and when their car sold or wasn't right, the draft offers the best match: "I just found a 2017 Chevrolet Camaro 2dr Cpe in garnet red, 85K miles, $14,240…"
+  - Flags when a customer's car is no longer in inventory (likely sold).
+  - Car intelligence board: new arrivals and price drops that fit someone waiting, with stock numbers.
+- Checked live on Dec 19: no Camaro SS in stock for Veronica, no Frontier/Pathfinder near $9K for K Wood (cheapest is $32K), a Camaro coupe for Edward (convertibles excluded), Prologues near $25K for Jenni.
+
 ## v30 (Dec 19, 2026)
 - Pausing a customer now uses DriveCentric's own Snooze (found on the customer card: Snooze → note + date → Snooze Deal), with a note saying why and when to check back. If Snooze doesn't take the date, it falls back to moving the task date like before.
 - Snooze shows up on Engaged/Visit/Proposal deals; Leads don't have it, so those still get the task date moved.
