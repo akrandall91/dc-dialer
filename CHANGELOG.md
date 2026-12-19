@@ -2,6 +2,15 @@
 
 Each version is one bookmark build. The panel header shows the version you're running.
 
+## v33 (Dec 19, 2026)
+- New: 💲 Send the proposal to their tablet (inside the 🧾 Guest sheet box).
+  - Reads the proposal or desking screen open in DriveCentric: price, fees, tax, trade, payoff, rebates, amount financed, out the door, rate, and the payment options (a down × term grid or single payments).
+  - Shows it as plain lines you can fix before sending. Options look like: `$2,000 down · 72 mo · $412.33/mo`.
+  - **Send numbers** puts it on that guest's sheet (matched by name). If they're not on the lot yet, it attaches when their visit starts.
+  - **Keep their tablet updated**: while the proposal is open, any change in DriveCentric goes over within about 5 seconds as a new version (v2, v3…). A new version clears their old pick.
+  - On the tablet: a *Numbers from DriveCentric* card with **Show them the numbers**. The guest sees a quiet reveal (their car, the breakdown, out the door, then the options), taps one, then **This one**. The pick shows on the desk card, pings the salesperson, and goes into Copy for DriveCentric.
+  - First version of the reader: it was built without a real DriveCentric proposal screen to look at, so check the lines the first few times.
+
 ## v32 (Dec 19, 2026)
 - New: 🧾 Guest sheet button in the panel header. Connects DriveCentric to the Floor Tool Kit guest sheet so nobody retypes a customer when they show up. DriveCentric stays the record.
   - Reads the open customer card: first and last name, how they came in (Internet lead, Phone up, or Be-back when the card shows a past visit, plus how they first came in), the car, stock #, trade, and one line on why they're coming (what they want + the last thing they said). Phone numbers and emails never go over.
